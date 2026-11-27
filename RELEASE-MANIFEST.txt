@@ -1,0 +1,13 @@
+﻿SHA256  67755DD809D83635C80BD0BE74251840D51E802C30FDC6DF19933B4380FED337  QuantraPOS-v1.0-release.apk
+SizeBytes  43401784
+ApplicationId  com.aistudio.sales_inventory.qwrptz
+Version  1.0
+VersionCode  1
+FirebaseProject  quantra-pos-staging-20261102
+Signature  APK Signature Scheme v2 verified
+CertificateSHA1  86:84:9B:B9:6B:FC:E0:84:1A:EF:BE:C4:91:39:9D:8D:52:2A:7C:FA
+CertificateSHA256  DE:ED:86:EC:B7:52:7D:F3:AA:B3:B4:58:0E:71:31:A8:27:85:5B:0D:55:14:0F:A8:CE:5E:6C:81:CD:F4:59:3E
+UnitTests  6 passed; 0 failures
+GradleRelease  BUILD SUCCESSFUL
+Note  Android OAuth client missing from current Firebase config; update google-services.json before final public publication.
+Note  Gemini API key remains placeholder; Gemini-powered requests will report missing API key.
