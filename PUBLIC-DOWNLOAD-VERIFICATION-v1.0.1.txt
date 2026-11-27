@@ -8,3 +8,4 @@ Range request: HTTP 206; Range bytes 0-63 returned exactly 64 bytes.
 Node Worker tests: 8 passed; 0 failed.
 No GitHub authorization header or Drive cookie was required by the final Cloudflare /download verification request.
 Temporary verification downloads were deleted.
+GitHub Release asset: anonymous HTTP 200; downloaded 43,401,776 bytes; SHA-256 026A62E7E9C52EC0C9BCC608F92D2B8E127887BD821763D331854D8A734524D1; exact match; temporary verification download deleted.
