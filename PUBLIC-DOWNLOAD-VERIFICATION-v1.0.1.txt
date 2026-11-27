@@ -1,34 +1,10 @@
-Quantra POS v1.0.1 Option A verification record
-Verified: 2026-11-27T12:02:23.493Z
-
-Google Drive file
-Name: QuantraPOS-v1.0.1-release.apk
-Folder: Quantra POS Releases
-File ID: 1_FwbajnicHrPZzLtK7oV4XMNq5VdlXmP
-Link: https://drive.google.com/file/d/1_FwbajnicHrPZzLtK7oV4XMNq5VdlXmP/view
-General access: Anyone with the link
-Role: Viewer
-
-APK verification
-Size: 43401776 bytes
-SHA-256: 026A62E7E9C52EC0C9BCC608F92D2B8E127887BD821763D331854D8A734524D1
-Package: com.aistudio.sales_inventory.qwrptz
-Version: 1.0.1 (versionCode 2)
-Signature: APK Signature Scheme v2 verified
-
-Anonymous Google Drive download
-- Clean curl request to the direct URL first returned the Drive large-file confirmation HTML page.
-- Followed the public confirmation form action without cookies or authorization headers.
-- Download result: 43401776 bytes.
-- SHA-256 matched the signed local APK.
-- Result: PASS.
-
-Cloudflare Worker
-Base URL: https://quantrapos-updates.kaelbuilds-apps.workers.dev
-GET /health: HTTP 200; ok=true; releaseConfigured=true.
-GET /latest-release: HTTP 200; valid JSON; versionCode=2; versionName=1.0.1; minSupportedVersionCode=1.
-downloadUrl: https://quantrapos-updates.kaelbuilds-apps.workers.dev/download
-GET /download: HTTP 302 to drive.usercontent.google.com with Drive confirmation token, then HTTP 200 application/octet-stream.
-Downloaded bytes through Worker: 43401776.
-SHA-256 through Worker: 026A62E7E9C52EC0C9BCC608F92D2B8E127887BD821763D331854D8A734524D1.
-Result: PASS.
+﻿Verification record — Quantra POS v1.0.1
+Checked: 2026-11-27T20:10:40+08:00
+Drive sharing: Anyone with the link — Viewer confirmed in the Google Drive Share dialog.
+Worker /health: HTTP 200, ok=true, releaseConfigured=true.
+Worker /latest-release: HTTP 200; valid JSON; versionCode=2; versionName=1.0.1; minSupportedVersionCode=1; downloadUrl=https://quantrapos-updates.kaelbuilds-apps.workers.dev/download.
+Worker /download: anonymous HTTP 200; downloaded 43401776 bytes; SHA-256 026A62E7E9C52EC0C9BCC608F92D2B8E127887BD821763D331854D8A734524D1; exact match to signed local APK.
+Range request: HTTP 206; Range bytes 0-63 returned exactly 64 bytes.
+Node Worker tests: 8 passed; 0 failed.
+No GitHub authorization header or Drive cookie was required by the final Cloudflare /download verification request.
+Temporary verification downloads were deleted.
