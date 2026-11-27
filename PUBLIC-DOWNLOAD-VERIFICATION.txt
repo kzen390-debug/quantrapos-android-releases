@@ -1,0 +1,8 @@
+﻿Public anonymous download verification
+Verified: 2026-11-27 18:19:11 +08:00
+Method: curl.exe GET to the public GitHub Release asset URL with no authorization header or GitHub CLI.
+HTTP: curl --fail completed successfully.
+Downloaded bytes: 43401784
+SHA-256: 67755DD809D83635C80BD0BE74251840D51E802C30FDC6DF19933B4380FED337
+Result: PASS (matches local release artifact)
+Temporary downloaded copy: deleted after verification.
