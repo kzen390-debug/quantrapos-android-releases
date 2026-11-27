@@ -1,0 +1,24 @@
+Release: Quantra POS Android v1.0.1
+Version code: 2
+Application ID: com.aistudio.sales_inventory.qwrptz
+APK: QuantraPOS-v1.0.1-release.apk
+Organized artifact: C:\Users\ronie\Documents\QuantraPOS-Release-2026-11-27\artifacts\QuantraPOS-v1.0.1-release.apk
+Size bytes: 43401776
+SHA256: 026A62E7E9C52EC0C9BCC608F92D2B8E127887BD821763D331854D8A734524D1
+Min SDK: 24
+Target SDK: 36
+Launcher label: Sales & Inventory Tracker
+Signing scheme: APK Signature Scheme v2 verified
+Signer SHA-1: 86849bb96bfce0841aefbec491399d8d522a7cfa
+Signer SHA-256: deed86ecb7527df3aab3b4580e7131a827855b0d55140fa8ce5e6c81cdf4593e
+Firebase project: quantra-pos-staging-20261102
+Google Sign-In: owner-confirmed working
+Update manifest URL: https://quantrapos-updates.kaelbuilds-apps.workers.dev/latest-release
+Download URL: https://quantrapos-updates.kaelbuilds-apps.workers.dev/download
+Drive file ID: 1_FwbajnicHrPZzLtK7oV4XMNq5VdlXmP
+Drive sharing: Anyone with the link — Viewer
+Worker health: HTTP 200, releaseConfigured=true
+Worker latest-release: HTTP 200, valid v1.0.1 JSON
+Worker-proxied anonymous APK: HTTP 302 -> HTTP 200, exact SHA-256 match
+Published at: 2026-11-27T20:06:41+08:00
+Publication status: COMPLETE — Option A
